@@ -39,12 +39,14 @@ Drill into Subdomain -> Shows more or less the same than Domains Overview Screen
 * Domain Roles (multiple roles)
   * Add domain role name - includes uniqueness check, can choose from predefined roles
   * Remove domain role
+
 * Messages consumed/produced
   * Add command, event, queries - uniqueness checks for names, is not linked to sources/targets but just names. Long term perspective could be to link it to sources/message contracts, prefill values from source code,...
+
 * Dependencies and Relationships
   * Add connections - to other bounded contexts, classification of collaboration, inbound/outbound, pick collaborators (domain, bounded context)
   * Delete connection
-  * Define collaborator relation - via DDD collaboration patterns
+  * Define collaborator relation - via DDD collaboration patterns / context mapping patterns
 
 ## Namespaces Screen
 
@@ -54,8 +56,8 @@ URLs are handled a bit different - URLs shows link and displays the value as lin
 
 ### Actions
 
-* Create namespace (named or from template) - template helps creating but behaves like a normal namespace later on
-* Add label/value (Label may be empty)
+* Create namespace (named or from predefined template) - template helps creating but behaves like a normal namespace later on
+* Add label/value (Label value may be empty)
 * Remove label/value
 * Delete namespace
 
@@ -67,6 +69,6 @@ Displays all domains/subdomains/bounded contexts and filter for namespace values
 
 ## API
 * API endpoint for each of the actions
-* Pulling a object graph but collaborators are not returned because they are not owned by a domain
+* Pulling a object graph but collaborators are not returned because they are not owned by a single domain / bounded context
 
 
